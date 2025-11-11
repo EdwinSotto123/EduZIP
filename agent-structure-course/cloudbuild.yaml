@@ -1,0 +1,12 @@
+steps:
+  - name: 'gcr.io/cloud-builders/docker'
+    args:
+      - 'build'
+      - '-t'
+      - 'gcr.io/$PROJECT_ID/agent-structure:latest'
+      - '-f'
+      - 'agent-structure-course/Dockerfile'
+      - '.'
+images:
+  - 'gcr.io/$PROJECT_ID/agent-structure:latest'
+
